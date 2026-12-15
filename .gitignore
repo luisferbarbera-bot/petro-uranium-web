@@ -3,3 +3,6 @@ dist/
 work/
 *.log
 _privado/
+decrypted/
+.staticrypt.json
+*.zip
